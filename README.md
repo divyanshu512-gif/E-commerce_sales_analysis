@@ -3,4 +3,5 @@
 ## About company 
 - Wayfair sells furniture and home goods online across the US, from kitchenware and bedding to lighting and decor.
 
-## Scenario
+## The scenario
+
