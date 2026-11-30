@@ -4,4 +4,4 @@
 - Wayfair sells furniture and home goods online across the US, from kitchenware and bedding to lighting and decor.
 
 ## The scenario
-- You're a data analyst on the e-commerce team. The head of e-commerce is preparing next year's plan and wants an honest picture of how sales went in 2024 and 2025. The order
+- You're a data analyst on the e-commerce team. The head of e-commerce is preparing next year's plan and wants an honest picture of how sales went in 2024 and 2025. The order data comes
