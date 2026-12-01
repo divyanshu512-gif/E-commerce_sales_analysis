@@ -6,5 +6,5 @@
 ## The scenario
 - You're a data analyst on the e-commerce team. The head of e-commerce is preparing next year's plan and wants an honest picture of how sales went in 2024 and 2025. The order data comes straight from an export, so it hasn't been checked or cleaned.
 
-
+## Task
 
