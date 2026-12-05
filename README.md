@@ -11,4 +11,4 @@
 
 ## Instructions
 
-**1**. Load the four files and check each 
+**1**. Load the four files and check each one 
