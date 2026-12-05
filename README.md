@@ -11,4 +11,4 @@
 
 ## Instructions
 
-**1**. Load the four files and check each one for problems before you analyze anything, such as 
+**1**. Load the four files and check each one for problems before you analyze anything, such as repeated
