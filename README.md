@@ -11,4 +11,4 @@
 
 ## Instructions
 
-**1**. Load the four files and check each one for problems before you analyze anything, such as repeated records, inconsistent labels and missing values.
+**1**. Load the four files and check each one for problems before you analyze anything, such as repeated records, inconsistent labels and missing values. 
